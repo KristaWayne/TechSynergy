@@ -1,0 +1,2 @@
+# TechSynergy
+Education landing
